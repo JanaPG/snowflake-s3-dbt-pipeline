@@ -10,5 +10,5 @@ End-to-end data pipeline project.
 - [x] Snowflake storage integration
 - [x] External stage creation - completed on july 22 2026
 - [x] COPY INTO raw table - completed on july 22 2026
-- [ ] dbt staging models
+- [x] dbt staging models
 - [ ] dbt mart models
